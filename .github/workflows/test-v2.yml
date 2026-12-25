@@ -220,7 +220,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install committed
-        uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2.88.0
+        uses: taiki-e/install-action@cb21635faa06ceaf680d847699fdb2eecaf38b39 # v2.91.6
         with:
           tool: committed
 
@@ -245,7 +245,7 @@ jobs:
           fetch-depth: 0
 
       - name: Install git-cliff and typos
-        uses: taiki-e/install-action@86f7a0ffb25f40114606501a311ebcfaf882ea32 # v2.88.0
+        uses: taiki-e/install-action@cb21635faa06ceaf680d847699fdb2eecaf38b39 # v2.91.6
         with:
           tool: git-cliff,typos
 
